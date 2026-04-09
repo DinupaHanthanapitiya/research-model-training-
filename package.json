@@ -1,0 +1,6 @@
+{
+  "name": "Smart Contract Analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered Smart Contract Vulnerability Detection System with React Frontend and FastAPI Backend"
+}
