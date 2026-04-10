@@ -1,8 +1,3 @@
-# Large data files - keep locally but don't push to GitHub
-dataset/
-data/
-models/
-
 # Virtual environments
 venv/
 .venv/
